@@ -1,0 +1,145 @@
+m255
+K4
+z2
+13
+cModel Technology
+Z0 dD:/alu8_mdv
+!s112 0.1
+!i10d 8192
+!i10e 25
+!i10f 100
+T_opt
+V=Xi_?Z0[NKZ^RS<5?1Ok[3
+04 16 4 work tb_alu8_directed fast 0
+=1-182649f5be3c-6b1265f9-234-47ec
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+Z1 OL;O;10.2c;57
+Z2 dD:/alu8_mdv
+!s110 1796367865
+T_opt1
+!s110 1796367941
+V59eQHl[_1AO<e^j[nT_?72
+04 13 4 work tb_exhaustive fast 0
+=1-182649f5be3c-6b126645-291-f94
+o-quiet -auto_acc_if_foreign -work work
+n@_opt1
+R1
+valu8
+Z3 DXx6 sv_std 3 std 0 22 `a<MJET1=lN@jzbA7kHm;1
+Z4 DXx4 work 13 alu8_defs_pkg 0 22 ^A>PY;HDLVINQ1c<?`>D82
+Z5 !s110 1796367914
+!s100 mH@m:ed8PU3X>O>?=UY1]1
+I>hRNnb`LO:7icMMQQMY5L3
+Z6 V`JN@9S9cnhjKRR_L]QIcM3
+!s105 alu8_sv_unit
+S1
+R2
+Z7 w1796367796
+8rtl/alu8.sv
+Frtl/alu8.sv
+L0 16
+Z8 OL;L;10.2c;57
+r1
+31
+Z9 !s108 1796367914.858000
+Z10 !s107 tb/check/tb_exhaustive.sv|tb/common/alu8_ref_pkg.sv|rtl/alu8.sv|rtl/alu8_defs_pkg.sv|
+Z11 !s90 -reportprogress|300|-sv|rtl/alu8_defs_pkg.sv|rtl/alu8.sv|tb/common/alu8_ref_pkg.sv|tb/check/tb_exhaustive.sv|
+Z12 o-sv -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!i10b 1
+!s85 0
+!i111 0
+Xalu8_defs_pkg
+R3
+R5
+!s100 _iK1IIn<31Q_3MFNbY[Ph3
+I^A>PY;HDLVINQ1c<?`>D82
+V^A>PY;HDLVINQ1c<?`>D82
+S1
+R2
+R7
+8rtl/alu8_defs_pkg.sv
+Frtl/alu8_defs_pkg.sv
+L0 7
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s85 0
+!i111 0
+Xalu8_ref_pkg
+R3
+R4
+R5
+IQD6BRWYSz;hzo4HCL?HKG2
+VQD6BRWYSz;hzo4HCL?HKG2
+S1
+R2
+R7
+8tb/common/alu8_ref_pkg.sv
+Ftb/common/alu8_ref_pkg.sv
+L0 8
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s100 2?:06H7PNF>hYPmOWAIXh0
+!s85 0
+!i111 0
+vtb_alu8_directed
+R3
+R4
+!s110 1796367856
+I]TiEmmnJJ3Ef2N@BZc[WN3
+R6
+S1
+R2
+R7
+8tb/01_directed/tb_alu8_directed.sv
+Ftb/01_directed/tb_alu8_directed.sv
+L0 8
+R8
+r1
+31
+!s108 1796367856.147000
+!s107 tb/01_directed/tb_alu8_directed.sv|rtl/alu8.sv|rtl/alu8_defs_pkg.sv|
+!s90 -reportprogress|300|-sv|rtl/alu8_defs_pkg.sv|rtl/alu8.sv|tb/01_directed/tb_alu8_directed.sv|
+R12
+!s100 RENJ9BIAbH:_e?DC;AK0C1
+!s105 tb_alu8_directed_sv_unit
+!i10b 1
+!s85 0
+!i111 0
+vtb_exhaustive
+R3
+R4
+DXx4 work 12 alu8_ref_pkg 0 22 QD6BRWYSz;hzo4HCL?HKG2
+R5
+I?fQ9A92AYl=cPTZP7?o`?1
+R6
+S1
+R2
+R7
+8tb/check/tb_exhaustive.sv
+Ftb/check/tb_exhaustive.sv
+L0 9
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s100 Eko74P1co;fPZ;<DAld^z3
+!s105 tb_exhaustive_sv_unit
+!s85 0
+!i111 0

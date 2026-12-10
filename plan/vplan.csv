@@ -1,0 +1,18 @@
+ID,Section,Feature,Description,Priority,Metric,Coverage items,Goal,Tests
+F1,1.Lenh,Thuc thi moi ma lenh,"13 lenh hop le va ma du tru 13..15 deu duoc thuc thi it nhat 1 lan",P1,Functional,cg_alu.cp_op,100,random;corner
+F2.1,2.Toan hang,Gia tri bien cua a va b,"a/b nhan cac gia tri 00,01,7F,80,FF va 2 vung giua",P1,Functional,cg_alu.cp_a;cg_alu.cp_b,100,random;corner
+F2.2,2.Toan hang,Moi lenh x moi loai a,"Cross lenh x nhom gia tri a (bo ma du tru)",P1,Functional,cg_alu.x_op_a,100,corner
+F2.3,2.Toan hang,Lenh 2 toan hang x moi loai b,"Cross ADD/SUB/AND/OR/XOR x nhom gia tri b",P2,Functional,cg_alu.x_op_b,100,corner
+F3.1,3.Co,Co C/Z/N/V nhan ca 0 va 1,"Moi co deu duoc quan sat o ca 2 trang thai",P1,Functional,cg_alu.cp_c;cg_alu.cp_z;cg_alu.cp_n;cg_alu.cp_v,100,random
+F3.2,3.Co,Co C theo tung lenh,"Lenh logic khong bao gio bat C (ignore_bins)",P1,Functional,cg_alu.x_op_c,100,corner
+F3.3,3.Co,Co Z theo tung lenh,"Moi lenh hop le deu co the cho ket qua 0",P1,Functional,cg_alu.x_op_z,100,corner
+F3.4,3.Co,Co N theo tung lenh,"SHR khong the bat N (ignore_bins)",P2,Functional,cg_alu.x_op_n,100,random
+F3.5,3.Co,Co V theo tung lenh,"Chi ADD/SUB/INC/DEC co the tran",P1,Functional,cg_alu.x_op_v,100,corner
+F4,4.Bien,SUB voi a == b,"Bien cua co muon: a == b phai cho C = 0",P1,Functional,cg_alu.cp_sub_eq,100,corner
+F5.1,5.Giao thuc,Lien tuc va co chu ky nghi,"valid_i lien tiep va cach 1..3 chu ky",P1,Functional,cg_alu.cp_gap,100,random
+F5.2,5.Giao thuc,Do tre 1 chu ky va khong co valid gia,"Assertion a_latency + a_no_spurious khong bao gio fail",P1,Assertion,u_alu8_sva.a_latency;u_alu8_sva.a_no_spurious,100,all
+F5.3,5.Giao thuc,Kich ban thoi gian,"cover property c_back2back / c_gap duoc kich hoat",P2,Assertion,u_alu8_sva.c_back2back;u_alu8_sva.c_gap,100,all
+F6,6.Chuoi lenh,Chuyen tiep giua cac lenh,"ADD->SUB; ADD/SUB->logic; du tru->hop le",P3,Functional,cg_alu.cp_op_seq,100,random
+F7,7.Loi,Xu ly ma lenh khong hop le,"Ma 13..15: err=1, y=0, moi co = 0 (a_err_clean)",P1,Assertion,u_alu8_sva.a_err_clean;u_alu8_sva.c_err_then_ok,100,all
+F8,8.Code,Do phu code cua RTL,"Line/branch 100%, toggle >= 95% tren module alu8",P2,Code,alu8:line;alu8:branch;alu8:toggle,100,all
+F9,9.Kiem tra,Scoreboard khong co loi,"So sanh 100% giao dich voi mo hinh tham chieu, 0 mismatch",P1,Check,scoreboard,100,all
